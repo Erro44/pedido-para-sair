@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: pink;
+    text-align: center;
+    color: hotpink;
+}
+
+.hidden {
+    display: none;
+}
+
+h1, h2 {
+    text-shadow: 1px 1px 2px white;
+}
+
+#hearts-container {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    font-size: 30px;
+    cursor: pointer;
+    animation: fall 5s linear forwards;
+}
+
+@keyframes fall {
+    from { top: -40px; }
+    to { top: 500px; opacity: 0; }
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yesBtn {
+    background-color: hotpink;
+    color: white;
+}
+
+#noBtn {
+    background-color: white;
+    color: hotpink;
+    position: relative;
+}
+/* Seu CSS original aqui */
+
+/* Novo: contagem regressiva */
+#countdown {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 80px;
+    font-weight: bold;
+    color: #fff;
+    animation: pulse 1s infinite;
+    z-index: 999;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Partículas */
+.particle {
+    position: absolute;
+    font-size: 20px;
+    animation: floatUp 1s ease-out forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+}
+
+/* Coração dourado */
+.golden {
+    filter: drop-shadow(0 0 8px gold);
+}
+
+/* Transição final */
+.fade-out {
+    animation: fadeOut 1s forwards;
+}
+@keyframes fadeOut {
+    to { opacity: 0; }
+}

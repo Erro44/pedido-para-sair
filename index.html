@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Jogo Romântico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game">
+        <h1>Clique nos corações! ❤️</h1>
+        <p>Pontos: <span id="score">0</span>/10</p>
+        <div id="hearts-container"></div>
+    </div>
+
+    <div id="question" class="hidden">
+        <h2>Você quer sair comigo? 💌</h2>
+        <div class="buttons">
+            <button id="yesBtn">Sim 😍</button>
+            <button id="noBtn">Não 😅</button>
+        </div>
+    </div>
+
+    <div id="final" class="hidden">
+        <h2>Sabia que você diria sim 😍💞</h2>
+        <audio autoplay loop>
+            <source src="musica.mp3" type="audio/mpeg">
+        </audio>
+    </div> 
+     <!-- Novo: contador inicial -->
+    <div id="countdown" class="hidden"></div>
+
+    <!-- Novo: ranking -->
+    <div id="ranking" class="hidden">
+        Melhor tempo: <span id="best-time">--</span>s
+    </div>
+
+    <!-- Sons -->
+    <audio id="heartbeat-sound" src="sounds/heartbeat.mp3" loop></audio>
+    <audio id="click-sound" src="sounds/click.mp3"></audio>
+    <audio id="no-sound" src="sounds/no.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
